@@ -14,6 +14,7 @@
   main { max-width: 760px; margin: 0 auto; padding: 32px 16px 64px; }
   h1 { font-size: 1.7rem; line-height: 1.25; margin: 0 0 4px; }
   h2 { font-size: 1.2rem; margin: 32px 0 8px; }
+  h3 { font-size: 1.05rem; margin: 20px 0 4px; }
   p, li { margin: 8px 0; }
   ul { padding-left: 1.3em; }
   .meta { color: var(--muted); margin: 0 0 16px; }
@@ -29,78 +30,157 @@
 <!-- ===================== ENGLISH ===================== -->
 <section id="en" lang="en">
 <h1>SilverFox InControl – Privacy Policy</h1>
-<p class="meta">Effective date: 5 October 2026</p>
+<p class="meta">Effective date: 7 December 2026</p>
 
 <p>SilverFox InControl ("the app") lets you operate other apps on your Android device, such as
-navigation apps, with the SilverFox handlebar controller. The app is published by
-Pietilä Subcon Oy (SilverFox Controllers), Finland ("we").</p>
+navigation apps, with the SilverFox handlebar controller. From version 2.0 it also includes a ride
+dashboard, a map with navigation, group sharing and vehicle data. The app is published by
+SilverFox Controllers, Finland ("we"). This policy covers versions 1.x and 2.0; the features
+related to location, maps, group sharing, QR codes, tyre sensors and vehicle data exist only in
+version 2.0 and later.</p>
 
-<p><strong>In short: the app does not collect, store on our servers, sell or share any personal
-data. Everything the app needs stays on your device.</strong></p>
+<p><strong>In short:</strong></p>
+<ul>
+  <li>There is no account, no advertising, and we do not run analytics.</li>
+  <li>Your settings, vehicle data and routes are stored on your device.</li>
+  <li>Your location leaves the device when you turn group sharing on (end-to-end encrypted), and
+      partly when you use maps, place search or route data downloads, as described below.</li>
+  <li>We receive information about you only if you contact us or send a report.</li>
+</ul>
 
 <h2>Accessibility Service</h2>
 <p>The app uses Android's Accessibility Service API. This is needed for the app's core function:
 operating other apps with the handlebar controller. With your permission, the service:</p>
 <ul>
-  <li>receives the button presses of the SilverFox controller;</li>
+  <li>receives hardware key presses. It acts on those of the SilverFox controller and, only if you
+      turn on the setting that lets the volume buttons open apps, on those of your device's volume
+      buttons. Key presses are not stored or transmitted;</li>
   <li>performs the taps, pans and zooms you have calibrated, in the app currently on screen;</li>
-  <li>identifies which app is on screen (its package name), so that the right calibration is used;</li>
-  <li>shows the F1/F2 mode indicator on top of other apps;</li>
+  <li>identifies which app is on screen (its package name), so that the right calibration is
+      used;</li>
+  <li>shows the F1/F2 mode indicator, floating information panels, group messages and the
+      calibration view on top of other apps;</li>
   <li>during calibration only, takes a temporary screenshot to show a magnifier. The screenshot is
-      kept in memory only for the duration of the calibration and is never saved or transmitted.</li>
+      kept in memory only for the duration of the calibration and is never saved or
+      transmitted.</li>
 </ul>
-<p>The service does not read what you type, does not read text or other content of other apps,
-and does not send any information obtained through the Accessibility Service off the device.
-The app shows an explanation of this and asks for your consent before you are taken to the
-Android accessibility settings. You can turn the service off at any time in Android's
-accessibility settings.</p>
+<p>The service does not read what you type, does not read text or other content of other apps, and
+information obtained through the Accessibility Service is not sent off the device. The app shows an explanation
+and asks for your consent before you are taken to the Android accessibility settings. You can turn
+the service off at any time in those settings.</p>
+
+<h2>Location</h2>
+<p>With your permission, the app uses the device's location to show your speed, trip distance and
+riding time, to estimate the remaining fuel range, to show your position on the map, to navigate and
+to share your position with your group. Location tracking runs while you are using InControl, also
+when another app is in front, and it starts by itself when a SilverFox controller is connected and
+the device is charging. If group sharing is on, location tracking and sharing can continue after you
+close InControl. A notification is shown while tracking runs, and you can stop it from there. The app
+does not request Android's background location permission.</p>
+<p>Trip and fuel figures are stored on your device. The app does not send us your location.</p>
+
+<h2>Group sharing</h2>
+<p>Group sharing is off until you turn it on and accept the group sharing terms of use. While it is
+on, the app sends to everyone who has the same group code: your nickname and marker colour,
+location, speed, device battery level, estimated fuel range, tyre pressures and the messages you
+send, including automatic low battery and low fuel messages. Location is sent about every 10 seconds
+while moving, also after longer distances, and about once a minute when stationary. If sharing
+pauses because you close the app or disconnect the controller or charger, it resumes when you use
+them again. Turning sharing off ends it, and it also ends automatically after 12 hours.</p>
+<p>The content is end-to-end encrypted with a key derived from the group code. It is relayed by a
+message server (EMQX Cloud, provided by EMQ Technologies, located in the EU, Frankfurt region).
+Neither we nor the server provider have the group code, so we cannot read the content. The server
+can see technical data such as your IP address, connection times, a random installation identifier
+and an identifier of the group that does not reveal the code. The provider may process technical
+data also outside the EU.</p>
+<p>The server keeps only your latest encrypted position, not a history, and does not keep messages.
+The position is removed when you turn sharing off. If the app closes unexpectedly, it may remain on
+the server until another group member's app removes it as outdated.</p>
+<p>Anyone who has the group code can see what you share, so give it only to people you trust. You can
+block a user on your device. Blocking does not stop that user from seeing you; change the group code
+if needed.</p>
+
+<h2>Reports and contact</h2>
+<p>If you report a user or a message, the app prepares an email that you send yourself. It contains
+your description, the reported nickname, the message text if the report concerns a message, times,
+random identifiers of the user and the group, and the app version. We receive this and your email
+address. We use them to handle the report and may give them to the authorities when the law requires
+it or when someone is in danger (legal basis: our legitimate interest in keeping the service safe,
+and our legal obligations). We keep reports and other messages from you no longer than 12 months
+after the matter has been closed, unless the law requires longer.</p>
+
+<h2>Maps, search and route data</h2>
+<p>These services are provided by third parties. Like any internet request, a request reveals your
+IP address to the provider.</p>
+<ul>
+  <li><strong>Map images:</strong> the app downloads the area you are viewing from
+      <a href="https://openfreemap.org/">OpenFreeMap</a> and elevation shading from Terrain Tiles on
+      Amazon Web Services. If you choose the national terrain map, also from the National Land Survey
+      of Finland, Kartverket (Norway) and the Estonian Land and Spatial Development Board.</li>
+  <li><strong>Place search:</strong> the text you type and the location of the map view (which can be
+      your own location) are sent to the <a href="https://photon.komoot.io/">Photon</a> service of
+      komoot. The text is also sent to the search service of the National Land Survey of
+      Finland.</li>
+  <li><strong>Route data:</strong> routes are calculated on your device. The map data they need is
+      downloaded from <a href="https://brouter.de/">brouter.de</a> in large area tiles, which shows
+      roughly which region you are interested in. The terrain map can download the tile of the viewed
+      area automatically.</li>
+</ul>
+<p>Fuel stations and shelters shown on the map are included in the app. GPX files are read and
+written only when you choose them, and they are not uploaded. When you record a ride, the route is
+saved as a GPX file in the Download/InControl folder of your device; it is not uploaded either.</p>
+
+<h2>QR codes</h2>
+<p>To join a group by QR code, the app uses the code scanner of Google Play services. The app does
+not need the camera permission, the image is processed on the device, and the app receives only the
+scan result. Google's scanner collects diagnostic and usage data, such as device information, app
+package name and version, installation identifiers, performance figures and error codes. See
+<a href="https://developers.google.com/ml-kit/android-data-disclosure">Google's description of this
+data</a> and <a href="https://policies.google.com/privacy">Google's privacy policy</a>.</p>
+
+<h2>Bluetooth and sensors</h2>
+<p>The app connects to the SilverFox controller over Bluetooth Low Energy to receive button presses
+and to read the controller's battery level and firmware version. If you add tyre pressure sensors,
+the app listens to their Bluetooth broadcasts and stores the identifiers of your sensors on your
+device. On Android 11 and older, Android requires the location permission for Bluetooth scanning.</p>
 
 <h2>Data stored on your device</h2>
-<p>The app stores its settings locally on your device: calibrated touch points per app, the apps
-selected for the F1/F2 modes, sensitivity, pan and zoom settings, the selected language, the
-controller model and whether you have accepted the in-app safety notice. To let you choose apps
-for F1/F2, the app reads the list of installed apps on the device; this list is not stored
-beyond the selections you make and is never transmitted.</p>
-<p>If Android's own backup is enabled on your device, these settings may be included in the
-backup that Android makes to your Google account. That backup is managed by Google and you, not
-by us.</p>
+<p>The app stores on your device: calibrated touch points, the apps selected for the controller,
+controller and display settings, language, vehicle profiles with fuel and service records, tyre
+sensor identifiers, trip figures, imported and recorded routes, downloaded route data, your group nickname, group
+code and the key derived from it, blocked users, and whether you have accepted the notices and
+terms. To let you choose apps, the app reads the list of installed apps; the list is not stored
+beyond your selections and is never transmitted.</p>
+<p>If Android's own backup is enabled on your device, some of this data may be included in the backup
+that Android makes to your Google account. That backup is managed by Google and you, not by us.</p>
 
-<h2>Bluetooth</h2>
-<p>The app connects to the SilverFox controller over Bluetooth Low Energy to receive button
-presses and to read the controller's battery level and firmware version. On Android 11 and
-older, Android requires the location permission for Bluetooth scanning; the app does not use
-it to determine your location. On Android 12 and newer, location is not requested.</p>
-
-<h2>Internet connections</h2>
-<p>The app connects to the internet only to check for and download firmware updates for the
-SilverFox controller. It fetches a version file and, when you choose to update, the firmware file
-from GitHub (github.com and raw.githubusercontent.com). The version of the app distributed
-outside Google Play also checks GitHub in the same way for new versions of the app itself.
-No personal data is sent in these requests. As with any internet request, GitHub receives your device's IP address; see
-<a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub's privacy statement</a>.</p>
-<p>The app contains no advertising, analytics, crash reporting or other third-party tracking
-libraries, and it does not use any account or sign-in.</p>
+<h2>Other internet connections</h2>
+<p>The app checks for and downloads controller firmware updates from GitHub. The version of the app
+distributed outside Google Play also checks GitHub for new versions of the app. See
+<a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub's
+privacy statement</a>.</p>
 
 <h2>Notifications</h2>
-<p>The notification permission is used only to show a status bar icon while the controller
-service is active.</p>
+<p>Notifications are used to show that the controller service or location tracking is active and to
+show messages from your group.</p>
 
 <h2>Children</h2>
-<p>The app is not directed at children and does not knowingly process any data about children.</p>
+<p>The app is not directed at children and we do not knowingly process data about children.</p>
 
 <h2>Your rights</h2>
-<p>Because we do not collect or hold personal data about you, there is no data for us to
-access, correct or delete. You can remove all data stored by the app by clearing the app's
-storage or uninstalling the app. If you believe your data protection rights have been
-infringed, you can contact the Finnish Data Protection Ombudsman
+<p>You can stop sharing at any time, withdraw permissions in Android's settings, and remove the data
+stored by the app by clearing its storage or uninstalling it. For data we hold about you, such as a
+report or an email, you can ask for access, correction or deletion, or object to or restrict the
+processing, by contacting us. If you believe your data protection rights have been infringed, you can
+contact the Finnish Data Protection Ombudsman
 (<a href="https://tietosuoja.fi/en">tietosuoja.fi</a>).</p>
 
 <h2>Changes</h2>
-<p>If this policy changes, the updated version will be published on this page with a new
-effective date.</p>
+<p>If this policy changes, the updated version will be published on this page with a new effective
+date.</p>
 
 <h2>Contact</h2>
-<p>Pietilä Subcon Oy (SilverFox Controllers)<br>
+<p>SilverFox Controllers<br>
 Business ID: 2198922-5<br>
 Email: <a href="mailto:info@silverfoxcontrollers.com">info@silverfoxcontrollers.com</a></p>
 </section>
@@ -110,69 +190,153 @@ Email: <a href="mailto:info@silverfoxcontrollers.com">info@silverfoxcontrollers.
 <!-- ===================== SUOMI ===================== -->
 <section id="fi" lang="fi">
 <h1>SilverFox InControl – Tietosuojaseloste</h1>
-<p class="meta">Voimassa 5.10.2026 alkaen</p>
+<p class="meta">Voimassa 7.12.2026 alkaen</p>
 
 <p>SilverFox InControl ("sovellus") mahdollistaa Android-laitteen muiden sovellusten, kuten
-navigointisovellusten, käytön SilverFox-ohjaimella. Sovelluksen julkaisija on
-Pietilä Subcon Oy (SilverFox Controllers), Suomi ("me").</p>
+navigointisovellusten, käytön SilverFox-ohjaimella. Versiosta 2.0 alkaen siinä on myös mittaristo,
+navigointikartta, ryhmäjako ja ajoneuvon tiedot. Sovelluksen julkaisija on SilverFox Controllers,
+Suomi ("me"). Seloste koskee versioita 1.x ja 2.0; sijaintiin, karttoihin, ryhmäjakoon,
+QR-koodeihin, rengasantureihin ja ajoneuvon tietoihin liittyvät toiminnot ovat vain versiossa 2.0
+ja uudemmissa.</p>
 
-<p><strong>Lyhyesti: sovellus ei kerää henkilötietoja, ei tallenna niitä palvelimillemme, ei myy
-eikä jaa niitä. Kaikki sovelluksen tarvitsema tieto pysyy laitteellasi.</strong></p>
+<p><strong>Lyhyesti:</strong></p>
+<ul>
+  <li>Sovelluksessa ei ole käyttäjätiliä eikä mainoksia, emmekä kerää analytiikkaa.</li>
+  <li>Asetuksesi, ajoneuvon tiedot ja reitit tallentuvat laitteellesi.</li>
+  <li>Sijaintisi lähtee laitteelta, kun kytket ryhmäjaon päälle (päästä päähän salattuna), ja
+      osittain, kun käytät karttoja, paikkahakua tai lataat reititysaineistoa, kuten alla
+      kerrotaan.</li>
+  <li>Saamme tietoja sinusta vain, jos otat meihin yhteyttä tai lähetät ilmoituksen.</li>
+</ul>
 
 <h2>Esteettömyyspalvelu</h2>
 <p>Sovellus käyttää Androidin esteettömyyspalvelua (Accessibility Service API). Sitä tarvitaan
 sovelluksen päätoimintoon eli muiden sovellusten käyttämiseen ohjaimella. Luvallasi palvelu:</p>
 <ul>
-  <li>vastaanottaa SilverFox-ohjaimen näppäinpainallukset;</li>
+  <li>vastaanottaa laitteen fyysisten näppäinten painallukset. Se reagoi SilverFox-ohjaimen
+      painalluksiin sekä laitteen äänenvoimakkuusnappeihin vain, jos otat käyttöön asetuksen, jolla
+      napit avaavat sovelluksia. Painalluksia ei tallenneta eikä lähetetä;</li>
   <li>tekee kalibroimasi napautukset, siirrot ja zoomaukset ruudulla olevassa sovelluksessa;</li>
-  <li>tunnistaa, mikä sovellus on ruudulla (sen pakettinimen), jotta oikea kalibrointi on käytössä;</li>
-  <li>näyttää F1/F2-tilamerkin muiden sovellusten päällä;</li>
+  <li>tunnistaa, mikä sovellus on ruudulla (sen pakettinimen), jotta oikea kalibrointi on
+      käytössä;</li>
+  <li>näyttää muiden sovellusten päällä F1/F2-tilamerkin, kelluvat tietopaneelit, ryhmän viestit ja
+      kalibrointinäkymän;</li>
   <li>ottaa ainoastaan kalibroinnin aikana väliaikaisen kuvakaappauksen suurennuslasia varten.
       Kuvakaappaus on vain muistissa kalibroinnin ajan, eikä sitä tallenneta tai lähetetä.</li>
 </ul>
 <p>Palvelu ei lue kirjoittamaasi tekstiä eikä muiden sovellusten tekstiä tai muuta sisältöä, eikä
-se lähetä esteettömyyspalvelun kautta saatuja tietoja laitteelta. Sovellus kertoo tämän ja
-pyytää suostumuksesi ennen kuin sinut ohjataan Androidin esteettömyysasetuksiin. Voit kytkeä
-palvelun pois milloin tahansa Androidin esteettömyysasetuksista.</p>
+esteettömyyspalvelun kautta saatuja tietoja lähetetä laitteelta. Sovellus kertoo tämän ja pyytää
+suostumuksesi ennen kuin sinut ohjataan Androidin esteettömyysasetuksiin. Voit kytkeä palvelun pois
+niistä milloin tahansa.</p>
+
+<h2>Sijainti</h2>
+<p>Luvallasi sovellus käyttää laitteen sijaintia näyttääkseen nopeuden, ajetun matkan ja ajoajan,
+arvioidakseen jäljellä olevan polttoaineen riittävyyden, näyttääkseen sijaintisi kartalla,
+navigoidakseen ja jakaakseen sijaintisi ryhmällesi. Sijaintiseuranta on käynnissä, kun käytät
+InControlia, myös toisen sovelluksen ollessa edessä, ja se käynnistyy itsestään, kun
+SilverFox-ohjain on yhdistetty ja laite on latauksessa. Jos ryhmäjako on päällä, seuranta ja jako
+voivat jatkua InControlin sulkemisen jälkeen. Seurannan aikana näkyy ilmoitus, josta sen voi
+lopettaa. Sovellus ei pyydä Androidin taustasijaintilupaa.</p>
+<p>Matka- ja polttoainetiedot tallentuvat laitteellesi. Sovellus ei lähetä sijaintiasi meille.</p>
+
+<h2>Ryhmäjako</h2>
+<p>Ryhmäjako on pois päältä, kunnes kytket sen päälle ja hyväksyt ryhmäjaon käyttöehdot. Sen ollessa
+päällä sovellus lähettää kaikille, joilla on sama ryhmän tunnus: nimimerkkisi ja merkin värin,
+sijaintisi, nopeuden, laitteen akun varauksen, polttoainearvion, rengaspaineet ja lähettämäsi
+viestit, myös automaattiset ilmoitukset vähäisestä akusta ja polttoaineesta. Sijainti lähetetään
+liikkeellä noin 10 sekunnin välein, pidemmällä matkalla tiheämmin, ja paikallaan noin kerran
+minuutissa. Jos jako keskeytyy, koska suljet sovelluksen tai irrotat ohjaimen tai laturin, se
+jatkuu, kun käytät niitä uudelleen. Jako päättyy, kun kytket sen pois, ja viimeistään itsestään
+12 tunnin kuluttua.</p>
+<p>Sisältö salataan päästä päähän ryhmän tunnuksesta johdetulla avaimella. Sen välittää
+viestipalvelin (EMQX Cloud, palveluntarjoaja EMQ Technologies, sijainti EU:ssa Frankfurtin
+alueella). Meillä eikä palveluntarjoajalla ole ryhmän tunnusta, joten emme voi lukea sisältöä.
+Palvelin näkee teknisiä tietoja, kuten IP-osoitteesi, yhteysajat, satunnaisen asennuskohtaisen
+tunnisteen ja ryhmän tunnisteen, josta tunnus ei käy ilmi. Palveluntarjoaja voi käsitellä teknisiä
+tietoja myös EU:n ulkopuolella.</p>
+<p>Palvelin säilyttää vain viimeisimmän salatun sijaintisi, ei historiaa, eikä säilytä viestejä.
+Sijainti poistetaan, kun kytket jaon pois. Jos sovellus sulkeutuu odottamatta, se voi jäädä
+palvelimelle, kunnes toisen ryhmäläisen sovellus poistaa sen vanhentuneena.</p>
+<p>Jokainen, jolla on ryhmän tunnus, näkee jakamasi tiedot, joten anna tunnus vain ihmisille, joihin
+luotat. Voit estää käyttäjän omalla laitteellasi. Esto ei estä häntä näkemästä sinua; vaihda
+tarvittaessa ryhmän tunnus.</p>
+
+<h2>Ilmoitukset käyttäjistä ja yhteydenotot</h2>
+<p>Jos ilmoitat käyttäjän tai viestin, sovellus laatii sähköpostin, jonka lähetät itse. Siinä on
+kuvauksesi, ilmoitettu nimimerkki, viestin teksti, jos ilmoitus koskee viestiä, ajankohdat,
+käyttäjän ja ryhmän satunnaiset tunnisteet sekä sovelluksen versio. Saamme nämä tiedot ja
+sähköpostiosoitteesi. Käytämme niitä ilmoituksen käsittelyyn ja voimme luovuttaa ne viranomaisille,
+kun laki sitä edellyttää tai joku on vaarassa (käsittelyperuste: oikeutettu etumme pitää palvelu
+turvallisena sekä lakisääteiset velvoitteemme). Säilytämme ilmoitukset ja muut viestisi enintään
+12 kuukautta asian päättymisen jälkeen, ellei laki edellytä pidempää aikaa.</p>
+
+<h2>Kartat, haku ja reititysaineisto</h2>
+<p>Nämä palvelut ovat kolmansien osapuolten tarjoamia. Kuten kaikissa internetpyynnöissä,
+palveluntarjoaja näkee IP-osoitteesi.</p>
+<ul>
+  <li><strong>Karttakuvat:</strong> sovellus lataa katselemasi alueen
+      <a href="https://openfreemap.org/">OpenFreeMap</a>-palvelusta ja korkeusvarjostuksen Amazon Web
+      Servicesin Terrain Tiles -aineistosta. Jos valitset kansallisen maastokartan, myös
+      Maanmittauslaitokselta, Kartverketiltä (Norja) ja Viron maa- ja aluehallituksen
+      palvelusta.</li>
+  <li><strong>Paikkahaku:</strong> kirjoittamasi teksti ja karttanäkymän sijainti (joka voi olla oma
+      sijaintisi) lähetetään komootin <a href="https://photon.komoot.io/">Photon</a>-palveluun. Teksti
+      lähetetään myös Maanmittauslaitoksen hakupalveluun.</li>
+  <li><strong>Reititysaineisto:</strong> reitit lasketaan laitteellasi. Niiden tarvitsema
+      kartta-aineisto ladataan <a href="https://brouter.de/">brouter.de</a>-palvelusta isoina
+      alueruutuina, mikä kertoo likimäärin, mikä seutu kiinnostaa sinua. Maastokartta voi ladata
+      katsotun alueen ruudun automaattisesti.</li>
+</ul>
+<p>Kartan huoltoasemat ja laavut sisältyvät sovellukseen. GPX-tiedostoja luetaan ja kirjoitetaan
+vain, kun valitset ne itse, eikä niitä lähetetä minnekään. Kun tallennat ajetun reitin, se
+tallentuu GPX-tiedostoksi laitteesi Download/InControl-kansioon, eikä sitäkään lähetetä
+minnekään.</p>
+
+<h2>QR-koodit</h2>
+<p>Ryhmään liittymiseen QR-koodilla sovellus käyttää Google Play -palvelujen koodinlukijaa. Sovellus
+ei tarvitse kameralupaa, kuva käsitellään laitteella ja sovellus saa vain luetun koodin sisällön.
+Googlen lukija kerää diagnostiikka- ja käyttötietoja, kuten laitteen tiedot, sovelluksen
+pakettinimen ja version, asennustunnisteita, suorituskykylukuja ja virhekoodeja. Katso
+<a href="https://developers.google.com/ml-kit/android-data-disclosure">Googlen kuvaus näistä
+tiedoista</a> ja <a href="https://policies.google.com/privacy">Googlen tietosuojakäytäntö</a>.</p>
+
+<h2>Bluetooth ja anturit</h2>
+<p>Sovellus muodostaa Bluetooth Low Energy -yhteyden SilverFox-ohjaimeen vastaanottaakseen
+näppäinpainallukset ja lukeakseen ohjaimen akun varaustason ja laiteohjelmiston version. Jos lisäät
+rengaspaineanturit, sovellus kuuntelee niiden Bluetooth-lähetyksiä ja tallentaa anturiesi
+tunnisteet laitteellesi. Android 11:ssä ja vanhemmissa Android vaatii Bluetooth-skannaukseen
+sijaintiluvan.</p>
 
 <h2>Laitteelle tallennettavat tiedot</h2>
-<p>Sovellus tallentaa asetuksensa paikallisesti laitteellesi: sovelluskohtaiset kalibroidut
-kosketuspisteet, F1/F2-tiloihin valitut sovellukset, herkkyys-, siirto- ja zoomausasetukset,
-kielivalinnan, ohjaimen mallin sekä tiedon siitä, oletko hyväksynyt sovelluksen
-turvallisuusilmoituksen. Jotta voit valita F1/F2-tilojen sovellukset, sovellus lukee laitteeseen
-asennettujen sovellusten luettelon. Luetteloa ei tallenneta valintojesi lisäksi eikä sitä
-lähetetä minnekään.</p>
-<p>Jos Androidin oma varmuuskopiointi on laitteellasi päällä, nämä asetukset voivat sisältyä
+<p>Sovellus tallentaa laitteellesi: kalibroidut kosketuspisteet, ohjaimelle valitut sovellukset,
+ohjaimen ja näytön asetukset, kielen, ajoneuvoprofiilit polttoaine- ja huoltotietoineen,
+rengasanturien tunnisteet, matkatiedot, tuodut ja tallennetut reitit, ladatun reititysaineiston, ryhmän
+nimimerkkisi, ryhmän tunnuksen ja siitä johdetun avaimen, estetyt käyttäjät sekä tiedon
+hyväksymistäsi ilmoituksista ja ehdoista. Jotta voit valita sovelluksia, InControl lukee asennettujen
+sovellusten luettelon; luetteloa ei tallenneta valintojesi lisäksi eikä sitä lähetetä
+minnekään.</p>
+<p>Jos Androidin oma varmuuskopiointi on laitteellasi päällä, osa näistä tiedoista voi sisältyä
 Androidin Google-tilillesi tekemään varmuuskopioon. Varmuuskopiota hallinnoivat Google ja sinä,
 eivät me.</p>
 
-<h2>Bluetooth</h2>
-<p>Sovellus muodostaa Bluetooth Low Energy -yhteyden SilverFox-ohjaimeen vastaanottaakseen
-näppäinpainallukset ja lukeakseen ohjaimen akun varaustason ja laiteohjelmiston version.
-Android 11:ssä ja vanhemmissa Android vaatii Bluetooth-skannaukseen sijaintiluvan; sovellus ei
-käytä sitä sijaintisi selvittämiseen. Android 12:ssa ja uudemmissa sijaintilupaa ei pyydetä.</p>
-
-<h2>Internetyhteydet</h2>
-<p>Sovellus käyttää internetiä ainoastaan SilverFox-ohjaimen laiteohjelmistopäivitysten
-tarkistamiseen ja lataamiseen. Se hakee versiotiedoston ja, jos päätät päivittää,
-laiteohjelmistotiedoston GitHubista (github.com ja raw.githubusercontent.com). Google Playn
-ulkopuolella jaettava sovellusversio tarkistaa samalla tavalla GitHubista myös sovelluksen omat
-uudet versiot. Pyynnöissä ei lähetetä henkilötietoja. Kuten kaikissa internetpyynnöissä, GitHub näkee laitteesi IP-osoitteen;
-ks. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHubin tietosuojaseloste</a>.</p>
-<p>Sovelluksessa ei ole mainoksia, analytiikkaa, virheraportointia eikä muita kolmannen
-osapuolen seurantakirjastoja, eikä se käytä käyttäjätiliä tai kirjautumista.</p>
+<h2>Muut internetyhteydet</h2>
+<p>Sovellus tarkistaa ja lataa ohjaimen laiteohjelmistopäivitykset GitHubista. Google Playn
+ulkopuolella jaettava sovellusversio tarkistaa GitHubista myös sovelluksen uudet versiot. Katso
+<a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHubin
+tietosuojaseloste</a>.</p>
 
 <h2>Ilmoitukset</h2>
-<p>Ilmoituslupaa käytetään ainoastaan tilarivin kuvakkeen näyttämiseen, kun ohjainpalvelu on
-käynnissä.</p>
+<p>Ilmoituksilla näytetään, että ohjainpalvelu tai sijaintiseuranta on käynnissä, sekä ryhmältä
+tulevat viestit.</p>
 
 <h2>Lapset</h2>
-<p>Sovellusta ei ole suunnattu lapsille, eikä se tietoisesti käsittele lapsia koskevia tietoja.</p>
+<p>Sovellusta ei ole suunnattu lapsille, emmekä tietoisesti käsittele lapsia koskevia tietoja.</p>
 
 <h2>Oikeutesi</h2>
-<p>Koska emme kerää emmekä säilytä sinua koskevia henkilötietoja, meillä ei ole tietoja, joita
-voisit tarkastaa, korjata tai poistaa. Voit poistaa kaikki sovelluksen tallentamat tiedot
-tyhjentämällä sovelluksen tallennustilan tai poistamalla sovelluksen. Jos katsot, että
+<p>Voit lopettaa jaon milloin tahansa, perua käyttöoikeudet Androidin asetuksissa ja poistaa
+sovelluksen tallentamat tiedot tyhjentämällä sen tallennustilan tai poistamalla sovelluksen. Meillä
+olevista tiedoistasi, kuten ilmoituksesta tai sähköpostista, voit pyytää pääsyä, oikaisua tai
+poistoa sekä vastustaa tai rajoittaa käsittelyä ottamalla meihin yhteyttä. Jos katsot, että
 tietosuojaoikeuksiasi on loukattu, voit ottaa yhteyttä tietosuojavaltuutetun toimistoon
 (<a href="https://tietosuoja.fi">tietosuoja.fi</a>).</p>
 
@@ -181,7 +345,7 @@ tietosuojaoikeuksiasi on loukattu, voit ottaa yhteyttä tietosuojavaltuutetun to
 voimaantulopäivällä.</p>
 
 <h2>Yhteystiedot</h2>
-<p>Pietilä Subcon Oy (SilverFox Controllers)<br>
+<p>SilverFox Controllers<br>
 Y-tunnus: 2198922-5<br>
 Sähköposti: <a href="mailto:info@silverfoxcontrollers.com">info@silverfoxcontrollers.com</a></p>
 </section>
